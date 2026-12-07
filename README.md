@@ -1,2 +1,23 @@
-# nexus_Deck
-NEXUS is a modern PC control deck that transforms your Android smartphone into a customizable control center for your Windows PC. Designed with a premium interface, NEXUS aims to make controlling your PC easier, faster, and more convenient.
+
+# NEXUS
+### Your Phone. Your PC. One Control Deck.
+
+NEXUS is an Android-to-Windows PC control deck designed to turn your smartphone into a powerful and customizable control interface for your computer.
+
+**Key Features**
+- Android smartphone control interface
+- Windows PC companion software
+- Customizable control buttons
+- Modern and premium user interface
+- Designed for convenient PC interaction
+- Dedicated Android and Windows applications
+
+**Platforms**
+- Android
+- Windows
+
+**Official Website:** https://nexusdeck.ifree.page
+
+**Project:** NEXUS  
+**Tagline:** Remember Where It Matters.
+
